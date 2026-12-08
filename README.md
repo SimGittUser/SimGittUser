@@ -55,7 +55,7 @@
 
 <p>A video of me plays frame by frame as you scroll, the story runs alongside it,<br>and at the end the photo folds up like paper to reveal the wall behind it.</p>
 
-<a href="https://simgittuser.github.io/Portfolio/"><img src="assets/visit-site.svg" alt="Visit the live site" height="84"></a>
+<a href="https://simgittuser.github.io/Portfolio/"><img src="assets/visit-site.svg" alt="Open simgittuser.github.io/Portfolio" height="76"></a>
 
 </div>
 
