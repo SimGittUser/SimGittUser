@@ -55,30 +55,9 @@
 
 <p>A video of me plays frame by frame as you scroll, the story runs alongside it,<br>and at the end the photo folds up like paper to reveal the wall behind it.</p>
 
-<a href="https://simgittuser.github.io/Portfolio/"><img src="https://img.shields.io/badge/Visit_the_site-%E2%86%92-6b3df5?style=for-the-badge" alt="Visit the site"></a>
-&nbsp;
-<a href="https://github.com/SimGittUser/Portfolio"><img src="https://img.shields.io/badge/Read_the_code-121014?style=for-the-badge&logo=github&logoColor=white" alt="Read the code"></a>
+<a href="https://simgittuser.github.io/Portfolio/"><img src="assets/visit-site.svg" alt="Visit the live site" height="84"></a>
 
 </div>
-
-<br>
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🎞️ Scroll-scrubbed video</h4>
-      <sub>The clip is pre-cut into WebP frames by a Python + ffmpeg script. Scroll position picks the frame, and neighbouring frames cross-fade, so it stays smooth even on a fast trackpad.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>📄 Paper-fold reveal</h4>
-      <sub>When the story ends, the photo folds into quarters in 3D and lands on the wallpaper. It's all driven by scroll, so it plays backwards when you scroll up.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>⚡ No framework</h4>
-      <sub>Plain HTML, CSS and JavaScript, with no build step. A loading screen fetches every frame up front, so nothing pops in while you scroll.</sub>
-    </td>
-  </tr>
-</table>
 
 <br>
 
