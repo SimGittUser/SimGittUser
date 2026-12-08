@@ -10,6 +10,41 @@
 
 <br>
 
+## Featured projects
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/SimGittUser/RoadMapper-Public"><img src="assets/roadmapper.gif" alt="RoadMapper: the Why-ML screen, each goal plays a live scene" width="100%"></a>
+      <h3>RoadMapper</h3>
+      <p>Turns any topic into a step-by-step learning roadmap, with a placement quiz that skips what you already know. LLMs with tool calling clarify your goal and search YouTube and the web, and a two-layer ranker over 1,075 hand-vetted channels opens every chapter on a “Start here” video.</p>
+      <p><a href="https://roadmapper-yv3b.onrender.com">Live site ↗</a> · <a href="https://github.com/SimGittUser/RoadMapper-Public/releases/latest">Android app ↗</a></p>
+      <sub><b>Gemini · Tool calling · YouTube Data API · Node.js · Capacitor</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/SimGittUser/CGPA-Predictor"><img src="assets/cgpa.png" alt="CU Grade Predictor overview" width="100%"></a>
+      <h3>CU Grade Predictor</h3>
+      <p>A free grade planner for Chandigarh University students. It reads a marks screenshot with on-device OCR and works out the MST and end-sem marks needed to hit a target SGPA or CGPA. Cut-offs are calibrated on 54 real results and reproduce 48 of them exactly; the rest are one grade off.</p>
+      <p><a href="https://cu-grade-predictor.vercel.app">Live site ↗</a></p>
+      <sub><b>TypeScript · Vite · Tesseract.js · Monte Carlo</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/SimGittUser/SimGen"><img src="assets/simgen.png" alt="SimGen workspace" width="100%"></a>
+      <h3>SimGen</h3>
+      <p>Describe a physics simulation in plain English and a local LLM builds it in stages, running in a sandboxed canvas. No cloud, no API key, and a hardware guide for how heavy a simulation your machine can run.</p>
+      <sub><b>Ollama · Node.js · Canvas</b></sub>
+    </td>
+  </tr>
+</table>
+
+**More repositories:**
+[Reinforcement TrafficLight](https://github.com/SimGittUser?tab=repositories) (PPO signal control) ·
+[Snake DQN](https://github.com/SimGittUser/SnakeReinforcement) (Deep Q-learning in PyTorch) ·
+[Codeforces Scraper](https://github.com/SimGittUser/CodeForces-Scrapper) (API-based, resumable) ·
+[Tic-Tac-Toe](https://github.com/SimGittUser?tab=repositories) (unbeatable minimax engine)
+
+<br>
+
 ## My portfolio, as a short film
 
 <div align="center">
@@ -44,41 +79,6 @@
     </td>
   </tr>
 </table>
-
-<br>
-
-## Featured projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/SimGittUser/RoadMapper-Public"><img src="assets/roadmapper.gif" alt="RoadMapper: the Why-ML screen, each goal plays a live scene" width="100%"></a>
-      <h3>RoadMapper</h3>
-      <p>Turns any topic into a step-by-step learning roadmap, with a placement quiz that skips what you already know. LLMs with tool calling clarify your goal and search YouTube and the web, and a two-layer ranker over 1,075 hand-vetted channels opens every chapter on a “Start here” video.</p>
-      <p><a href="https://roadmapper-yv3b.onrender.com">Live site ↗</a> · <a href="https://github.com/SimGittUser/RoadMapper-Public/releases/latest">Android app ↗</a></p>
-      <sub><b>Gemini · Tool calling · YouTube Data API · Node.js · Capacitor</b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/SimGittUser/CGPA-Predictor"><img src="assets/cgpa.png" alt="CU Grade Predictor overview" width="100%"></a>
-      <h3>CU Grade Predictor</h3>
-      <p>A free grade planner for Chandigarh University students. It reads a marks screenshot with on-device OCR and works out the MST and end-sem marks needed to hit a target SGPA or CGPA. Cut-offs are calibrated on 54 real results and reproduce 48 of them exactly; the rest are one grade off.</p>
-      <p><a href="https://cu-grade-predictor.vercel.app">Live site ↗</a></p>
-      <sub><b>TypeScript · Vite · Tesseract.js · Monte Carlo</b></sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/SimGittUser/SimGen"><img src="assets/simgen.png" alt="SimGen workspace" width="100%"></a>
-      <h3>SimGen</h3>
-      <p>Describe a physics simulation in plain English and a local LLM builds it in stages, running in a sandboxed canvas. No cloud, no API key, and a hardware guide for how heavy a simulation your machine can run.</p>
-      <sub><b>Ollama · Node.js · Canvas</b></sub>
-    </td>
-  </tr>
-</table>
-
-**More repositories:**
-[Reinforcement TrafficLight](https://github.com/SimGittUser?tab=repositories) (PPO signal control) ·
-[Snake DQN](https://github.com/SimGittUser/SnakeReinforcement) (Deep Q-learning in PyTorch) ·
-[Codeforces Scraper](https://github.com/SimGittUser/CodeForces-Scrapper) (API-based, resumable) ·
-[Tic-Tac-Toe](https://github.com/SimGittUser?tab=repositories) (unbeatable minimax engine)
 
 <br>
 
