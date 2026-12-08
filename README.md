@@ -1,21 +1,49 @@
 <!--
   PROFILE README  (repo name must equal your GitHub username: SimGittUser/SimGittUser)
-
-  Placeholders to change (or run `python customize.py --help` and let it do the find-and-replace):
-    Akshit Singh       display name           (README + assets/header.svg)
-    linkedin.com/in/akshit-singh-00b567371   linkedin.com/in/<id>   (just the id)
-    akshitsingh1074@gmail.com      you@example.com
-    YOUR_PORTFOLIO  https://your-site.com  (delete the badge if you have none)
-    https://codeforces.com/profile/codeof_akshit       Codeforces handle
-    https://leetcode.com/u/codesof_akshit/     LeetCode username
 -->
 
 <div align="center">
 
 <img src="assets/8dfa27b1f9dfa9d3b3da3d03a7a5d3fa082fac3e5a3e94b3e5ebb08dc5fba27b.png" alt="Akshit Singh, B.Tech student in AI and ML" width="100%">
 
+</div>
+
+<br>
+
+## My portfolio, as a short film
+
+<div align="center">
+
+<a href="https://simgittuser.github.io/Portfolio/"><img src="assets/portfolio-preview.gif" alt="Portfolio preview: the photo folds away like paper to reveal a fox on a brick wall" width="100%"></a>
+
+<h3>Scroll, and the story plays.</h3>
+
+<p>A video of me plays frame by frame as you scroll, the story runs alongside it,<br>and at the end the photo folds up like paper to reveal the wall behind it.</p>
+
+<a href="https://simgittuser.github.io/Portfolio/"><img src="https://img.shields.io/badge/Visit_the_site-%E2%86%92-6b3df5?style=for-the-badge" alt="Visit the site"></a>
+&nbsp;
+<a href="https://github.com/SimGittUser/Portfolio"><img src="https://img.shields.io/badge/Read_the_code-121014?style=for-the-badge&logo=github&logoColor=white" alt="Read the code"></a>
 
 </div>
+
+<br>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎞️ Scroll-scrubbed video</h4>
+      <sub>The clip is pre-cut into WebP frames by a Python + ffmpeg script. Scroll position picks the frame, and neighbouring frames cross-fade, so it stays smooth even on a fast trackpad.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📄 Paper-fold reveal</h4>
+      <sub>When the story ends, the photo folds into quarters in 3D and lands on the wallpaper. It's all driven by scroll, so it plays backwards when you scroll up.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚡ No framework</h4>
+      <sub>Plain HTML, CSS and JavaScript, with no build step. A loading screen fetches every frame up front, so nothing pops in while you scroll.</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -26,14 +54,16 @@
     <td width="33%" valign="top">
       <a href="https://github.com/SimGittUser/RoadMapper-Public"><img src="assets/roadmapper.gif" alt="RoadMapper: the Why-ML screen, each goal plays a live scene" width="100%"></a>
       <h3>RoadMapper</h3>
-      <p>Tell it what you want to learn and it builds a roadmap from where you stand, with videos from hand-vetted channels. The Machine Learning track places you with concrete questions instead of self-ratings.</p>
-      <sub><b>Gemini · YouTube API · Node.js · vanilla JS</b></sub>
+      <p>Turns any topic into a step-by-step learning roadmap, with a placement quiz that skips what you already know. LLMs with tool calling clarify your goal and search YouTube and the web, and a two-layer ranker over 1,075 hand-vetted channels opens every chapter on a “Start here” video.</p>
+      <p><a href="https://roadmapper-yv3b.onrender.com">Live site ↗</a> · <a href="https://github.com/SimGittUser/RoadMapper-Public/releases/latest">Android app ↗</a></p>
+      <sub><b>Gemini · Tool calling · YouTube Data API · Node.js · Capacitor</b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/SimGittUser/CGPA-Predictor"><img src="assets/cgpa.png" alt="CU Grade Predictor overview" width="100%"></a>
       <h3>CU Grade Predictor</h3>
-      <p>Predicts grades, SGPA and CGPA under relative grading, and the minimum external marks needed for a target grade. Cutoffs are treated as uncertain (Monte Carlo, 4,000 runs) and matched 29 of 36 grades from a past batch.</p>
-      <sub><b>React · TypeScript · Vite</b></sub>
+      <p>A free grade planner for Chandigarh University students. It reads a marks screenshot with on-device OCR and works out the MST and end-sem marks needed to hit a target SGPA or CGPA. Cut-offs are calibrated on 54 real results and reproduce 48 of them exactly; the rest are one grade off.</p>
+      <p><a href="https://cu-grade-predictor.vercel.app">Live site ↗</a></p>
+      <sub><b>TypeScript · Vite · Tesseract.js · Monte Carlo</b></sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/SimGittUser/SimGen"><img src="assets/simgen.png" alt="SimGen workspace" width="100%"></a>
@@ -59,7 +89,7 @@ B.Tech student in **AI & ML**. I like taking an idea all the way to something th
 | | |
 |---|---|
 | **Studying** | B.Tech, Artificial Intelligence & Machine Learning |
-| **Research** | 4+ papers in the pipeline: reinforcement learning, explainable AI, applied ML |
+| **Research** | 5 accepted conference papers: reinforcement learning, explainable ML, ensembles |
 | **Building** | Learning-path generator, local-LLM physics sims, RL agents |
 | **Practising** | Competitive programming on Codeforces and LeetCode |
 
@@ -67,14 +97,15 @@ B.Tech student in **AI & ML**. I like taking an idea all the way to something th
 
 ## Research
 
-Papers I am writing up for publication. Links will go live as each one is out.
+Five accepted conference papers in reinforcement learning, explainable ML and ensemble methods.
 
-| Topic | Area | Status |
-|---|---|---|
-| Interpreting adaptive traffic-signal control decisions | Reinforcement learning (PPO), SHAP | ![status](https://img.shields.io/badge/in_preparation-ff9a62?style=flat-square) |
-| Identifying medicinal plants from leaf images | Computer vision, optimisation | ![status](https://img.shields.io/badge/in_preparation-ff9a62?style=flat-square) |
-| Explaining chess result classification across game phases | Explainable ML, Stockfish and Elo features | ![status](https://img.shields.io/badge/in_preparation-ff9a62?style=flat-square) |
-| More in the pipeline | | ![status](https://img.shields.io/badge/coming_soon-c9b6ff?style=flat-square) |
+| Paper | Venue | Role | Status |
+|---|---|---|---|
+| **PPO-Based Adaptive Traffic Signal Control for a Four-Way Intersection** | PDGC-2026 · 9th Intl. Conf. on Parallel, Distributed and Grid Computing (IEEE), JUIT Waknaghat | Second author & presenter | ![status](https://img.shields.io/badge/presented-Nov_2026-1f9d63?style=flat-square) |
+| **SHAP-Based Analysis of Stockfish-Assisted Features for Chess Result Classification** | [Intl. Conf. on Emerging Trends in Electronics, Computing, and Intelligent Systems](https://www.gpcet.ac.in/conf/index.html), Kurnool | Co-author & presenter | ![status](https://img.shields.io/badge/accepted-Dec_2026-6b3df5?style=flat-square) |
+| **An Explainable Gradient-Boosting Approach to Chess Outcome Prediction Using Player Ratings and Stockfish Evaluations** | [WCAISR-2027](https://www.cuchd.in/conference/wcaisr-2027/) · World Conf. on Autonomous Intelligent Systems & Robotics, Chandigarh University | First author & presenter | ![status](https://img.shields.io/badge/accepted-Jan_2027-6b3df5?style=flat-square) |
+| **An Ensemble Learning Framework for Employee Attrition Prediction and Retention Analysis** | [NMIC-2026](https://isve.in/nmic-2026/) · 6th Intl. Conf. on Nanoelectronics, ML, IoT & Computing Systems, Ranchi | Co-author | ![status](https://img.shields.io/badge/accepted-Nov_2026-6b3df5?style=flat-square) |
+| **Machine Learning-Based Framework for Climate Trend and Temperature Anomaly Prediction Using Ensemble Models** | [NMIC-2026](https://isve.in/nmic-2026/) · 6th Intl. Conf. on Nanoelectronics, ML, IoT & Computing Systems, Ranchi | Second author | ![status](https://img.shields.io/badge/accepted-Nov_2026-6b3df5?style=flat-square) |
 
 <br>
 
